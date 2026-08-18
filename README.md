@@ -2,7 +2,7 @@ gmail-mirror
 ============
 Scripts to mirror your gmail mailbox to local disc via IMAP. This README
 assumes some ability to use a unix shell and run commands. Whilst Google
-loves to remove programs and accesses, these script worked in Aug 2026.   
+loves to remove programs and accesses, these scripts worked in Aug 2026.   
   
 These scripts use an app-specific password (still allowed by Google) to access
 your Gmail account by IMAP.  Normally you would have to do the OAuth connection
