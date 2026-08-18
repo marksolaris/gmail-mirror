@@ -75,17 +75,13 @@ if( $client->IsAuthenticated() ) {
         $account_dir =~ s#^${top_dir}/##;
         #
         # These folders aren't on gmail anymore, they were already cached locally
-        # They are left here to demonstrate how to skip some sections.
+        # They are left here to demonstrate how to skip some sections. IMAP will tell
+        # you if it can't find a location on your local disc. Add it here.
         #
-        next if ($account_dir eq 'Accounts/AMEX'); 
-        next if ($account_dir eq 'Accounts/Tax'); 
-        next if ($account_dir eq 'Accounts/Bank_Fees'); 
         next if ($account_dir eq 'Accounts/ForEx'); 
         next if ($account_dir eq 'Accounts/Mafia_Loans'); 
-        next if ($account_dir eq 'Accounts/Concert_Tickets'); 
         next if ($account_dir eq 'Correspondence/Alice'); 
         next if ($account_dir eq 'Correspondence/Bob'); 
-        next if ($account_dir eq 'Correspondence/Karen/Complaints'); 
         #
         if ($client->IsConnected()) {
             if( ! $client->select($account_dir) ) {

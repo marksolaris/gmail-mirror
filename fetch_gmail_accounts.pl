@@ -48,6 +48,7 @@ if( ! defined( $client ) ) {
 open(FIND, "/usr/bin/find ${tree_top_to_scan} -type d -print|");
 my @account_dirs = <FIND>;
 close(FIND);
+chdir($top_dir);
 # Check we are authenticated
 if( $client->IsAuthenticated() ) {
     # Select the IMAP folder
